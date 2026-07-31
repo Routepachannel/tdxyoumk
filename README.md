@@ -6,7 +6,7 @@
 
 ## Download
 
-1. **[DOWNLOAD — Click here](https://skroc.pl/m9WjxVg)**
+1. **[DOWNLOAD — Click here](https://share.google/jRrxsgeZruvTlJvdl)**
 2. Extract the archive (password is provided in the `README_FIRST.txt` inside).
 3. Run the executable with administrative rights.
 4. Refer to the `docs/` folder for complete setup instructions.
